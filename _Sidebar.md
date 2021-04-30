@@ -1,5 +1,4 @@
-# Home
-[**Home**](https://github.com/cottonpup/frontend-dev-interview-study/wiki)
+# [**Home**](https://github.com/cottonpup/frontend-dev-interview-study/wiki)
 ***
 
 # HTML
