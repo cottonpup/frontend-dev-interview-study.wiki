@@ -1,5 +1,5 @@
-# 문서 형식(Doctype)
+## 문서 형식(Doctype)
 
-# XHML, HTML의 차이점
+## XHML, HTML의 차이점
 
-# Reference 
+## Reference 
