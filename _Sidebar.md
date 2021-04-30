@@ -8,6 +8,8 @@
 [CSS position]()
 
 # JavaScript
+[defer, async 스크립트]()
+[버블링과 캡쳐링]()
 
 # Web
 [브라우저 랜더링]()
