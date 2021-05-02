@@ -16,7 +16,7 @@
 
 <details><summary>JavaScript</summary>
 
-[defer, async 스크립트]()
+[defer, async 스크립트](https://github.com/cottonpup/frontend-dev-interview-study/wiki/script-and-its-attribute:async,-defer)
 
 [버블링과 캡쳐링]()
 
