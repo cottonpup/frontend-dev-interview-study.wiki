@@ -8,9 +8,9 @@ HTML5는 XHTML 1.0 이전 버전의 '느슨함'을 지향한다고 말할 수 �
 
 ## 정리 링크
 
-[cottonpup](https://www.notion.so/bluberrie06/HTML-Doctype-HTML-XHTML-2385d772c4e94c3c90eb160c635c6a8c)
-
 [hannah26hannah](https://uiyoji-journal.tistory.com/94)
+
+[cottonpup](https://www.notion.so/bluberrie06/HTML-Doctype-HTML-XHTML-2385d772c4e94c3c90eb160c635c6a8c)
 
 ## 참고할 자료
 
