@@ -2,7 +2,7 @@
 
 <details><summary>HTML</summary>
 
-[HTML에서 문서 형식(Doctype)과 XHML, HTML의 차이점](https://github.com/cottonpup/frontend-dev-interview-study/wiki/HTML%EC%97%90%EC%84%9C-%EB%AC%B8%EC%84%9C-%ED%98%95%EC%8B%9D(Doctype)%EA%B3%BC-XHML,-HTML%EC%9D%98-%EC%B0%A8%EC%9D%B4%EC%A0%90)
+[HTML에서 문서 형식(Doctype)과 XML, HTML의 차이점](https://github.com/cottonpup/frontend-dev-interview-study/wiki/HTML%EC%97%90%EC%84%9C-%EB%AC%B8%EC%84%9C-%ED%98%95%EC%8B%9D(Doctype)%EA%B3%BC-XML,-HTML%EC%9D%98-%EC%B0%A8%EC%9D%B4%EC%A0%90)
 
 </details>
 
