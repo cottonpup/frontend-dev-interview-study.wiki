@@ -8,7 +8,7 @@
    * [CSS display]()
    * [브라우저 랜더링]()
 3. **20210430**
-   * [defer, async 스크립트]()
+   * [defer, async 스크립트](https://github.com/cottonpup/frontend-dev-interview-study/wiki/script-and-its-attribute:async,-defer)
    * [버블링과 캡쳐링]()
 4. **20210502**
    * [화살표 함수와 일반함수의 차이]()
