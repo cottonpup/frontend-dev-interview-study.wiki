@@ -14,5 +14,5 @@
    * [화살표 함수와 일반함수의 차이]()
    * [this 키워드]()
 5. **20210505**
-   * [call, apply, bind]()
-   * [엄격모드]()
+   * [call, apply, bind](https://github.com/cottonpup/frontend-dev-interview-study/wiki/call(),-apply(),-bind())
+   * [엄격모드](https://github.com/cottonpup/frontend-dev-interview-study/wiki/use-strict-(%EC%97%84%EA%B2%A9-%EB%AA%A8%EB%93%9C))
