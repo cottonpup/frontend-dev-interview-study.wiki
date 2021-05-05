@@ -16,12 +16,10 @@
 
 <details><summary>JavaScript</summary>
 
-[defer, async 스크립트](https://github.com/cottonpup/frontend-dev-interview-study/wiki/script-and-its-attribute:async,-defer)
-
-[버블링과 캡쳐링]()
-[use strict(엄격모드)]()
-[call(), apply(), bind()](https://github.com/cottonpup/frontend-dev-interview-study/wiki/call(),-apply(),-bind())
-
+- [defer, async 스크립트](https://github.com/cottonpup/frontend-dev-interview-study/wiki/script-and-its-attribute:async,-defer)
+- [버블링과 캡쳐링]()
+- [use strict(엄격모드)]()
+- [call(), apply(), bind()](https://github.com/cottonpup/frontend-dev-interview-study/wiki/call(),-apply(),-bind())
 
 </details>
 
