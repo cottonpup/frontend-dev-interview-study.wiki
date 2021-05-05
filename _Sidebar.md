@@ -18,7 +18,7 @@
 
 - [defer, async 스크립트](https://github.com/cottonpup/frontend-dev-interview-study/wiki/script-and-its-attribute:async,-defer)
 - [버블링과 캡쳐링]()
-- [use strict(엄격모드)]()
+- [use strict(엄격모드)](https://github.com/cottonpup/frontend-dev-interview-study/wiki/use-strict-(%EC%97%84%EA%B2%A9-%EB%AA%A8%EB%93%9C))
 - [call(), apply(), bind()](https://github.com/cottonpup/frontend-dev-interview-study/wiki/call(),-apply(),-bind())
 
 </details>
